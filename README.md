@@ -4,7 +4,7 @@
 
 ## About Me
 
-I hold a Bachelor of Science in Psychology with an emphasis in Forensic Psychology and am currently pursuing a Master of Science in Cybersecurity at Grand Canyon University.
+I hold a Bachelor of Science in Psychology with an emphasis in Forensic Psychology and I am currently pursuing a Master of Science in Cybersecurity at Grand Canyon University.
 
 My professional interests include cybersecurity operations, digital forensics, network security, systems administration, and technical investigations.
 
