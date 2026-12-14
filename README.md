@@ -1,16 +1,40 @@
-## Hi there 👋
+# James Shipman
 
-<!--
-**Shipman602/Shipman602** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Cybersecurity Graduate Student | IT & Digital Forensics
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I hold a Bachelor of Science in Psychology with an emphasis in Forensic Psychology and am currently pursuing a Master of Science in Cybersecurity at Grand Canyon University.
+
+My professional interests include cybersecurity operations, digital forensics, network security, systems administration, and technical investigations.
+
+This portfolio documents my practical technical projects, laboratory exercises, and ongoing professional development.
+
+## Education
+
+- MS Cybersecurity — Grand Canyon University (In Progress)
+- BS Psychology, Forensic Psychology — Grand Canyon University (2026)
+
+## Technical Skills
+
+- Windows and Linux
+- PowerShell and Linux command line
+- Wireshark
+- Nmap
+- Virtualization
+- Network traffic analysis
+- Cryptographic hashing
+- Computer troubleshooting
+
+## Technical Projects
+
+Projects are currently being documented and added to this portfolio.
+
+## Professional Interests
+
+- Security Operations
+- Digital Forensics
+- Network Security
+- Incident Response
+- IT Infrastructure
+- Cybercrime Investigations
